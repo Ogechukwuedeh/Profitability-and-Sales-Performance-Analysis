@@ -2,242 +2,96 @@
 
 **An End-to-End Data Analytics and Business Intelligence Project**
 
-## 1. Executive Summary
+## Project Overview
 
-This project examines the sales and profitability performance of Global Superstore using data analysis and visualisation tools.
+This project looks at the sales and profit performance of Global Superstore using Microsoft Excel, MySQL and Power BI.
 
-The analysis focuses on how the business performs across different regions, product categories and customer segments. It also looks at how discounts and product returns affect the company's overall profit.
+The aim is to find out what is affecting the company's profit, identify products and business areas that are not doing well, and suggest ways to improve its performance.
 
-Using Microsoft Excel, MySQL and Power BI, the project identifies areas where the business is performing well, highlights products and regions that need attention, and provides recommendations on how the company can improve its performance.
+## Business Problem
 
-The findings show that although the company generates considerable revenue, some products and business activities are affecting the profit it makes. This shows that making more sales is not enough on its own; the company also needs to pay attention to how much profit it makes from those sales.
+Making high sales does not always mean a business is making enough profit. Some products may be selling but still making losses. Discounts and product returns can also reduce the profit a business makes.
 
-## 2. Business Background and Problem Statement
+This analysis focuses on finding out:
 
-Making sales is important to every business, but high sales do not always mean that a business is making enough profit. Discounts, product returns and other business costs can affect how much the company eventually earns.
+- Which products and categories are making losses.
+- How discounts may be affecting profit.
+- Which products have high return rates.
+- Why some regions perform better than others.
 
-The Global Superstore dataset provides an opportunity to examine these areas and understand some of the factors affecting the company's profitability.
+The main question is:
 
-The analysis focuses on the following concerns:
+**Where is the company losing money, why is it happening, and what can be done to prevent it from happening again?**
 
-- Discounts that may be reducing profit margins.
-- Product returns and their possible effect on business costs.
-- Product categories that are making losses.
-- Differences in sales and profit performance across regions.
-
-The main business question guiding this project is:
-
-**Where is the company losing profit, what is responsible for it, and what can be done to improve its performance?**
-
-## 3. Project Objectives
-
-The objectives of this analysis are to:
-
-- Evaluate the company's overall sales and profit performance.
-- Identify the regions and product categories contributing most to profit.
-- Examine products and categories that are making losses.
-- Understand how discounts affect profitability.
-- Examine product returns and their impact on business performance.
-- Provide practical recommendations based on the findings.
-
-## 4. Tools and Technologies
-
-The following tools were used throughout the project:
+## Tools and Analysis Process
 
 | Tool | Purpose |
 |---|---|
-| Microsoft Excel | Initial data inspection and preparation |
-| MySQL | Data transformation, joins and analysis |
-| Power BI | Dashboard development and data visualisation |
-| DAX | Creation of business measures and KPIs |
-| GitHub | Project documentation and presentation |
+| Microsoft Excel | Checking and preparing the data |
+| MySQL | Joining and analysing the data |
+| Power BI | Creating the dashboard |
+| DAX | Calculating business figures and KPIs |
+| GitHub | Documenting the project |
 
-## 5. Methodology and Data Analysis Process
+**How the Analysis Was Done**
 
-The project followed an end-to-end data analysis process, starting from data preparation to analysis and dashboard development.
+- **Excel:** Checked the data and prepared it for analysis.
+- **MySQL:** Joined the Orders and Returns tables and analysed sales and profit.
+- **Power BI:** Created KPIs, charts and filters to present the findings and make the dashboard interactive.
 
-### 5.1 Data Preparation – Microsoft Excel
+## Dashboard Overview
 
-The first stage involved inspecting the dataset, checking the available columns and making the necessary adjustments to prepare the data for analysis.
+The dashboard gives a clear picture of the company's sales and profit performance. It shows how different regions and product categories are performing and highlights areas that need attention.
 
-### 5.2 Data Transformation and Analysis – MySQL
-
-MySQL was used to carry out the major data transformations and prepare the data for further analysis.
-
-The activities included:
-
-- Joining the Orders and Returns tables.
-- Calculating total sales and profit.
-- Grouping business performance by region, product category and customer segment.
-- Preparing analysis-ready tables for Power BI.
-
-### 5.3 Dashboard Development – Power BI
-
-Power BI was used to present the analysis in an interactive dashboard.
-
-The dashboard development process involved:
-
-- Creating measures and KPIs using DAX.
-- Analysing sales and profit performance.
-- Comparing performance across regions and product categories.
-- Examining discount and return patterns.
-- Identifying loss-making products.
-- Adding slicers to allow users to explore the results using different filters.
-
-## 6. Dashboard Overview
-
-The Power BI dashboard provides an overview of the company's sales and profitability performance. It was designed to help users understand the business performance at a glance and identify areas that require attention.
-
-The dashboard covers the following areas:
-
-- Overall sales and profit performance.
-- Sales and profit trends.
-- Regional performance.
-- Product and category profitability.
-- Discount impact analysis.
-- Product return analysis.
-- Identification of loss-making products.
-
-### Dashboard Preview
+**Dashboard Preview**
 
 ![Dashboard](Dashboard.jpg)
 
-## 7. Key Findings and Business Insights
+## Key Findings
 
-The analysis revealed the following findings:
-
-### 7.1 Overall Business Performance
+The analysis showed the following results:
 
 | Performance Indicator | Result |
 |---|---:|
 | Total Sales | $12.64M |
 | Total Profit | $1.47M |
 | Profit Margin | 12% |
-| Total Orders | 25K |
+| Total Orders | 25.04K |
 
-The company recorded total sales of $12.64 million and a profit of $1.47 million, with a profit margin of 12%.
+Other findings include:
 
-Although the business generates considerable revenue, the profit margin shows that there is still room to improve how much the company makes from its sales.
+- **Regional Performance:** Central recorded the highest profit of approximately $0.31M, while Canada recorded the lowest at approximately $0.02M.
+- **Product Losses:** The Tables sub-category recorded a loss of $64,083.55.
+- **Product Returns:** Furniture had the highest return rate of 5.92%.
+- **Sales and Profit:** Higher sales did not always mean higher profit.
 
-### 7.2 Regional Performance
-
-The analysis showed differences in profitability across the regions.
-
-- **Central region:** Recorded the highest profit of $311,403.88.
-- **Canada:** Recorded the lowest profit of $17,817.39.
-
-This shows that the different regions are not performing at the same level. Management should look into what is contributing to the strong performance in the Central region and identify the reasons for the lower profit recorded in other regions.
-
-### 7.3 Product Profitability and Loss-Making Products
-
-The Tables sub-category recorded a loss of **-$64,083.55**.
-
-This is an important area that requires attention because the product line is reducing the company's overall profit.
-
-The company should review the cost of these products, their selling prices and the discounts being offered to understand why they are making losses.
-
-### 7.4 Impact of Product Returns
-
-The Furniture category recorded the highest return rate of **5.92%**.
-
-Frequent product returns can increase business costs and affect profit margins. The company should investigate why customers are returning these products and find ways to reduce the number of returns.
-
-### 7.5 Relationship Between Sales and Profit
-
-The analysis shows that profit generally increases as sales increase. However, making more sales does not automatically mean that the business is making enough profit.
-
-The company needs to pay closer attention to the products driving its sales, the discounts being offered and the profit contributed by each product category.
-
-## 8. Business Risks Identified
-
-Based on the findings, the following areas require management attention:
-
-### 8.1 Profit Reduction Through Discounting
-
-Discounts can help increase sales, but excessive discounting may reduce the amount of profit the company makes.
-
-### 8.2 Losses from Unprofitable Products
-
-The loss recorded in the Tables sub-category shows that some products may be contributing negatively to the company's overall profitability.
-
-### 8.3 Costs Associated with Product Returns
-
-The high return rate in the Furniture category may be adding to operational costs and reducing profit.
-
-### 8.4 Uneven Regional Performance
-
-The difference in profit across regions suggests that some markets may require a review of their sales and pricing strategies.
-
-Overall, the findings show that the main concern is not simply how much the company sells, but how well it manages its sales and other business activities to make better profit.
-
-## 9. Strategic Recommendations
+## Solutions and Preventive Measures
 
 Based on the findings, the following actions are recommended:
 
-### 9.1 Review the Discount Strategy
+| Problem Identified | What the Company Should Do | How to Prevent It from Happening Again |
+|---|---|---|
+| Losses from Tables | Review product costs, selling prices and discounts to understand why the products are making losses. | Regularly check the profit made from each product and take action when losses occur. |
+| High Furniture returns | Find out why customers are returning these products and improve product quality, descriptions and delivery. | Monitor product returns and address common customer complaints. |
+| Discounts affecting profit | Review discount levels and avoid giving discounts that reduce profit unnecessarily. | Set discount limits and regularly check how discounts affect profit. |
+| Differences in regional performance | Find out why some regions perform better than others and improve weaker areas. | Regularly compare sales and profit across regions to identify problems early. |
 
-- Avoid applying the same discount approach to all products.
-- Introduce targeted discounts based on product performance and profit margins.
-- Consider how discounts affect profit before approving promotional offers.
+Taking these steps could help the company reduce losses, manage product returns and improve the profit it makes.
 
-### 9.2 Review the Product Portfolio
+## Conclusion
 
-- Investigate the reasons behind the losses recorded in the Tables sub-category.
-- Review product costs, selling prices and discount levels.
-- Give more attention to products that contribute better profit.
-- Consider restructuring or discontinuing products that continue to make losses after proper review.
+The analysis shows that making high sales is not enough; a business also needs to pay attention to the profit it makes.
 
-### 9.3 Reduce Product Returns
+Global Superstore needs to address the losses from the Tables sub-category, investigate the high return rate in Furniture and pay closer attention to differences in regional performance.
 
-- Improve product quality checks.
-- Provide clearer and more accurate product descriptions.
-- Review packaging and delivery processes.
-- Investigate the main reasons for returns, especially within the Furniture category.
+Regularly checking these areas and taking action early could help the company reduce losses, prevent the same problems from happening again and make better business decisions.
 
-### 9.4 Improve Regional Performance
+This project shows how data analysis can help a business identify problems, understand what is happening and find better ways to improve its performance.
 
-- Examine the factors responsible for the strong profit recorded in the Central region.
-- Investigate the reasons for lower profitability in underperforming regions.
-- Review pricing, product demand and sales strategies across the different markets.
-- Develop strategies that address the needs and performance of each region.
-
-### 9.5 Make Profitability a Key Performance Measure
-
-The company should look beyond total sales when measuring business performance.
-
-Profit margin, total profit and the contribution of individual products and regions should also be monitored regularly.
-
-This will help management make better decisions about pricing, promotions, product investment and business expansion.
-
-## 10. Expected Business Value
-
-If the recommendations are properly evaluated and implemented, they could help the company:
-
-- Improve profit margins.
-- Reduce losses from unprofitable product lines.
-- Reduce costs associated with product returns.
-- Make better pricing and discount decisions.
-- Improve the performance of underperforming regions.
-- Make better decisions about products and business resources.
-
-These are expected benefits based on the findings and recommendations. They are not results already achieved by the company.
-
-## 11. Conclusion
-
-The Profitability and Sales Performance Analysis shows that making high sales does not always translate into better profitability.
-
-Although Global Superstore recorded $12.64 million in sales, the analysis identified areas that require attention. These include the losses recorded in the Tables sub-category, the high return rate in the Furniture category and differences in regional profitability.
-
-The findings show why businesses need to monitor both sales and profit rather than focusing on revenue alone.
-
-By reviewing its discount strategy, addressing loss-making products, reducing returns and improving regional performance, the company can make better use of its resources and work towards improved profitability.
-
-This project demonstrates how data analysis can help businesses understand their performance, identify areas that need improvement and make better-informed decisions.
-
-## 12. Project Author
+## About the Analyst
 
 **Ogechukwu Edeh**
 
 Data Analyst | Microsoft Excel | SQL | Power BI | Business Intelligence
 
-I am interested in using data to understand business problems, uncover useful insights and support better decision-making.
+I enjoy using data to understand business problems, find useful information and support better decision-making.
