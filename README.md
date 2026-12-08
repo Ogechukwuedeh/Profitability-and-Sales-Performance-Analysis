@@ -2,11 +2,15 @@
 
 **An End-to-End Data Analytics and Business Intelligence Project**
 
+---
+
 ## Project Overview
 
 This project looks at the sales and profit performance of Global Superstore using Microsoft Excel, MySQL and Power BI.
 
 The aim is to find out what is affecting the company's profit, identify products and business areas that are not doing well, and suggest ways to improve its performance.
+
+---
 
 ## Business Problem
 
@@ -23,6 +27,8 @@ The main question is:
 
 **Where is the company losing money, why is it happening, and what can be done to prevent it from happening again?**
 
+---
+
 ## Tools and Analysis Process
 
 | Tool | Purpose |
@@ -33,20 +39,27 @@ The main question is:
 | DAX | Calculating business figures and KPIs |
 | GitHub | Documenting the project |
 
+---
+
 **How the Analysis Was Done**
 
 - **Excel:** Checked the data and prepared it for analysis.
 - **MySQL:** Joined the Orders and Returns tables and analysed sales and profit.
 - **Power BI:** Created KPIs, charts and filters to present the findings and make the dashboard interactive.
 
+---
+
 ## Dashboard Overview
 
 The dashboard gives a clear picture of the company's sales and profit performance. It shows how different regions and product categories are performing and highlights areas that need attention.
+
+---
 
 **Dashboard Preview**
 
 ![Dashboard](Dashboard.jpg)
 
+---
 
 ## Key Findings
 
@@ -66,6 +79,8 @@ Other findings include:
 - **Product Returns:** Furniture had the highest return rate of 5.92%.
 - **Sales and Profit:** Higher sales did not always mean higher profit.
 
+---
+
 ## Solutions and Preventive Measures
 
 Based on the findings, the following actions are recommended:
@@ -79,6 +94,8 @@ Based on the findings, the following actions are recommended:
 
 Taking these steps could help the company reduce losses, manage product returns and improve the profit it makes.
 
+---
+
 ## Conclusion
 
 The analysis shows that making high sales is not enough; a business also needs to pay attention to the profit it makes.
@@ -88,6 +105,8 @@ Global Superstore needs to address the losses from the Tables sub-category, inve
 Regularly checking these areas and taking action early could help the company reduce losses, prevent the same problems from happening again and make better business decisions.
 
 This project shows how data analysis can help a business identify problems, understand what is happening and find better ways to improve its performance.
+
+---
 
 ## About the Analyst
 
