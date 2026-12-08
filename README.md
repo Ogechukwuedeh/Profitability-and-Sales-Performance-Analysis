@@ -2,11 +2,15 @@
 
 **An End-to-End Data Analytics and Business Intelligence Project**
 
+---
+
 ## Project Overview
 
 This project looks at the sales and profit performance of Global Superstore using Microsoft Excel, MySQL and Power BI.
 
 The aim is to find out what is affecting the company's profit, identify products and business areas that are not doing well, and suggest ways to improve its performance.
+
+---
 
 ## Business Problem
 
