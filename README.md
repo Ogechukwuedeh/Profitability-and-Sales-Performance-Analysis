@@ -41,7 +41,7 @@ The main question is:
 
 ---
 
-**How the Analysis Was Done**
+**How the Analysis was Done**
 
 - **Excel:** Checked the data and prepared it for analysis.
 - **MySQL:** Joined the Orders and Returns tables and analysed sales and profit.
