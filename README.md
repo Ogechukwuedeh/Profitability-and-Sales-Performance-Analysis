@@ -57,7 +57,7 @@ The dashboard gives a clear picture of the company's sales and profit performanc
 
 **Dashboard Preview**
 
-![Dashboard](Dashboard.jpg)
+![Dashboard](4_Dashboard/Dashboard.jpg)
 
 ---
 
